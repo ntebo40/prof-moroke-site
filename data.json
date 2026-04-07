@@ -1,0 +1,19 @@
+
+  "profile": {
+    "name": "Prof. Dr. Ntebogang Dinah Moroke",
+    "role": "Professor of Statistics",
+    "university": "North-West University",
+    "orcid": "0000-0001-8545-1860"
+  },
+  "nodes": [
+    {"id": "JSE-Eskom", "name": "Infrastructure Dataset", "type": "Data", "doi": "10.5281/zenodo.18925609"},
+    {"id": "IST-03", "name": "Quadrilogy", "type": "Paper", "doi": "10.5281/zenodo.19072906"},
+    {"id": "IST-04", "name": "Financial Metabolomics", "type": "Paper", "doi": "10.5281/zenodo.19339552"},
+    {"id": "CRISPR-DEO", "name": "Economic Dispatch", "type": "Paper", "journal": "IEEE Access"}
+  ],
+  "links": [
+    {"source": "JSE-Eskom", "target": "IST-03", "label": "Analysis"},
+    {"source": "IST-03", "target": "IST-04", "label": "Evolution"},
+    {"source": "JSE-Eskom", "target": "CRISPR-DEO", "label": "Optimization"}
+  ]
+}
