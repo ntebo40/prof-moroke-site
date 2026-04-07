@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prof. Moroke - Research Universe</title>
+  <script src="https://unpkg.com/3d-force-graph"></script>
+</head>
+<body>
+  <div id="3d-graph"></div>
+  <script>
+    // This tells the website to look at YOUR data file
+    fetch('data.json')
+      .then(res => res.json())
+      .then(data => {
+        const Graph = ForceGraph3D()
+          (document.getElementById('3d-graph'))
+            .graphData(data)
+            .nodeLabel('name')
+            .nodeAutoColorBy('type')
+            .onNodeClick(node => {
+              if(node.doi) window.open(`https://doi.org/${node.doi}`, '_blank');
+            });
+      });
+  </script>
+</body>
+</html>
